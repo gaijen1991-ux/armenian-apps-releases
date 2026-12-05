@@ -1,7 +1,9 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
-  "apkUrl": "https://github.com/gaijen1991-ux/armenian-apps-releases/releases/download/khoskaran-v1.0.5/KhoskaranPhrasebook-1.0.5-sideload.apk",
-  "sha256": "9f31b3d5f87d3245ec73edab0ec82505597f148dbdf39d5a490debfaee5c5351",
-  "message": "Доступно обновление Khoskaran Phrasebook 1.0.5: гранатовые цвета, больше тем и фраз"
+  "versionCode": 7,
+  "versionName": "1.1.0",
+  "apkUrl": "https://github.com/gaijen1991-ux/armenian-apps-releases/releases/download/khoskaran-v1.1.0/KhoskaranPhrasebook-1.1.0-sideload.apk",
+  "apkUrlFallback": "https://drive.google.com/uc?export=download&id=1GRH5_x5DoQHw-FTVpN3K7PoHUHAVBLxF",
+  "sha256": "f71546bb5ce137149f3c5e1b7df372b77946a712709dda333bbf7349b981f561",
+  "message": "Доступно обновление Khoskaran Phrasebook 1.1.0: 900 фраз в трёх уровнях, тест на слух, «Повторить сегодня», кнопка «Обновить» с фоновой загрузкой",
+  "notes": "Доступно обновление Khoskaran Phrasebook 1.1.0: 900 фраз в трёх уровнях, тест на слух, «Повторить сегодня», кнопка «Обновить» с фоновой загрузкой"
 }
