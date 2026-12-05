@@ -1,9 +1,9 @@
 {
-  "versionCode": 7,
-  "versionName": "1.1.0",
-  "apkUrl": "https://github.com/gaijen1991-ux/armenian-apps-releases/releases/download/khoskaran-v1.1.0/KhoskaranPhrasebook-1.1.0-sideload.apk",
-  "apkUrlFallback": "https://drive.google.com/uc?export=download&id=1GRH5_x5DoQHw-FTVpN3K7PoHUHAVBLxF",
-  "sha256": "f71546bb5ce137149f3c5e1b7df372b77946a712709dda333bbf7349b981f561",
-  "message": "Доступно обновление Khoskaran Phrasebook 1.1.0: 900 фраз в трёх уровнях, тест на слух, «Повторить сегодня», кнопка «Обновить» с фоновой загрузкой",
-  "notes": "Доступно обновление Khoskaran Phrasebook 1.1.0: 900 фраз в трёх уровнях, тест на слух, «Повторить сегодня», кнопка «Обновить» с фоновой загрузкой"
+  "versionCode": 8,
+  "versionName": "1.1.1",
+  "apkUrl": "https://github.com/gaijen1991-ux/armenian-apps-releases/releases/download/khoskaran-v1.1.1/KhoskaranPhrasebook-1.1.1-sideload.apk",
+  "apkUrlFallback": "https://drive.google.com/uc?export=download&id=1a5jGXQQa1XVIK6u228uHPkRWA8M5AahM",
+  "sha256": "7072ff0b6e1b8e4444eb134cd19828f072c5a03b4c7cea55f8bd7affa93ad8fc",
+  "message": "Доступно обновление Khoskaran Phrasebook 1.1.1: озвучка 300 фраз 3-го уровня",
+  "notes": "Доступно обновление Khoskaran Phrasebook 1.1.1: озвучка 300 фраз 3-го уровня"
 }
