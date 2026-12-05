@@ -1,8 +1,9 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
-  "apkUrl": "https://github.com/gaijen1991-ux/armenian-apps-releases/releases/download/mesrop-v1.0.5/MesropStart-1.0.5-sideload.apk",
-  "sha256": "432a5a084f1130275b984e2339347f6430ebceab874613ca92101d2898586442",
-  "message": "Доступно обновление Mesrop Start 1.0.5: новые питомцы, абрикосовые цвета, рисованный Арарат, больше слов и фраз",
-  "notes": "Доступно обновление Mesrop Start 1.0.5: новые питомцы, абрикосовые цвета, рисованный Арарат, больше слов и фраз"
+  "versionCode": 7,
+  "versionName": "1.1.0",
+  "apkUrl": "https://github.com/gaijen1991-ux/armenian-apps-releases/releases/download/mesrop-v1.1.0/MesropStart-1.1.0-sideload.apk",
+  "apkUrlFallback": "https://drive.google.com/uc?export=download&id=1Gd6TyN2TPHUJzD3xVJ_hBfKohqzIpNO6",
+  "sha256": "2fda3238e2c288fb1e36e45f333bed002c3886a89b01d530d585a914cddc247e",
+  "message": "Доступно обновление Mesrop Start 1.1.0: пропись букв пальцем, запись голоса, показ чтения, латиница, кнопка «Обновить» с фоновой загрузкой",
+  "notes": "Доступно обновление Mesrop Start 1.1.0: пропись букв пальцем, запись голоса, показ чтения, латиница, кнопка «Обновить» с фоновой загрузкой"
 }
